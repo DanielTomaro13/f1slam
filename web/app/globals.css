@@ -171,6 +171,13 @@ button.chip, a.chip { min-height: 34px; cursor: pointer; }
   background: var(--panel-2);
   border: 1px solid var(--border);
 }
+.sister-sep {
+  color: var(--muted);
+  opacity: 0.55;
+  flex-shrink: 0;
+  padding: 0 2px;
+  user-select: none;
+}
 @media (hover: hover) { .sister-link:hover { color: var(--text); } }
 
 /* ---- site header ---- */

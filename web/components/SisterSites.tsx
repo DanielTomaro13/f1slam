@@ -16,6 +16,8 @@ const SITES: { key: string; label: string; href: string; logo?: string }[] = [
   { key: "marketmover", label: "MarketMover", href: marketMoverHref("sister_bar"), logo: MARKETMOVER_MARK },
 ];
 
+const PORTFOLIO = { label: "Daniel Tomaro", href: "https://danieltomaro.com" };
+
 export default function SisterSites({ active }: { active: string }) {
   return (
     <div style={{ background: "#04080699", borderBottom: "1px solid var(--border)" }}>
@@ -33,6 +35,17 @@ export default function SisterSites({ active }: { active: string }) {
             </a>
           )
         )}
+        <span className="sister-sep" aria-hidden>
+          ·
+        </span>
+        <a
+          className="sister-link"
+          href={PORTFOLIO.href}
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          {PORTFOLIO.label}
+        </a>
       </div>
     </div>
   );
